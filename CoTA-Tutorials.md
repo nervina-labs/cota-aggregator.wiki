@@ -17,3 +17,8 @@
 - Build CoTA tx with SMT info from aggregators and send to CKB blockchain
 - https://github.com/nervina-labs/cota-generator
 
+### CoTA SDK JavaScript
+- Build CoTA tx with SMT info from aggregators and send to CKB blockchain
+- Wrap aggregator RPC APIs for JavaScript developers
+- https://github.com/nervina-labs/cota-sdk-js
+
